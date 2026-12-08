@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Main-Class: under.verse.core.Main
+Add-Opens: java.base/java.lang
+Enable-Native-Access: ALL-UNNAMED
+

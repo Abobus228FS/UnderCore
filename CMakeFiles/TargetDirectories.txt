@@ -1,0 +1,3 @@
+/media/artur/dfg/мусорка/радиоактивное/UnderCore/CMakeFiles/native_lib.dir
+/media/artur/dfg/мусорка/радиоактивное/UnderCore/CMakeFiles/edit_cache.dir
+/media/artur/dfg/мусорка/радиоактивное/UnderCore/CMakeFiles/rebuild_cache.dir

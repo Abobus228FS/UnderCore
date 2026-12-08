@@ -1,0 +1,8 @@
+network:
+  chat:
+    max-message-length: 256
+    allow-illegal-characters: false
+    allow-commands: true
+  eric-cartman: Я ЭРИК КАРТМАН НАХУЙ
+logging:
+  format: HH:mm:ss
